@@ -30,7 +30,8 @@ layout: default
             <a href="{{ site.image_fulls_loc | append: '/' | append: photo.name | relative_url }}"
                data-id="{{ pid }}"
                {%- if meta.title %} data-title="{{ meta.title | escape }}"{% endif -%}
-               {%- if meta.chain %} data-chain="{{ meta.chain }}"{% endif %}>
+               {%- if meta.chain %} data-chain="{{ meta.chain }}"{% endif -%}
+               {%- if meta.shop %} data-shop="{{ meta.shop }}"{% endif %}>
                 <img src="{{ site.image_thumbs_loc | append: '/' | append: photo.name | relative_url }}"
                      srcset="{{ site.image_thumbs_loc | append: '/' | append: photo.name | relative_url }} 512w,
                              {{ site.image_fulls_loc | append: '/' | append: photo.name | relative_url }} 1024w"

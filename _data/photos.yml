@@ -10,4 +10,24 @@
 #   title: "Early morning, Brussels"          # shown under the photograph in the viewer
 #   alt:   "A cobbled street in fog ..."      # description for screen readers and search engines
 #   chain: "https://etherscan.io/nft/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1/1"  # link to the minted token
-{}
+#   shop:  "https://collect.awalkaday.art/251-2022/"  # page of the photograph in the shop, if it is on sale
+
+# Photographs on sale. After a sale, remove the "shop" line.
+
+"ace0a75b":
+  title: "awalkaday 251-2022"
+  alt: "Black-and-white photograph of a tree covered in pale blossom in a park, with two people sitting in its shade"
+  chain: "https://etherscan.io/nft/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1/250"
+  shop: "https://collect.awalkaday.art/251-2022/"
+
+"22ab88d8":
+  title: "awalkaday 253-2022"
+  alt: "Black-and-white photograph, taken from below, of a round glass stair tower between two office wings"
+  chain: "https://etherscan.io/nft/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1/249"
+  shop: "https://collect.awalkaday.art/253-2022/"
+
+"7ec5c4a8":
+  title: "awalkaday 71-2022"
+  alt: "Black-and-white photograph of a narrow corner building where two cobbled streets meet, under a cloudy sky"
+  chain: "https://etherscan.io/nft/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1/195"
+  shop: "https://collect.awalkaday.art/71-2022/"
