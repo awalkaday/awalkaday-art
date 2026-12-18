@@ -162,25 +162,29 @@
     if (a) (new Image()).src = a.href;
   }
 
+  function captionLink(className, href, text) {
+    var l = doc.createElement('a');
+    l.className = className;
+    l.href = href;
+    l.target = '_blank';
+    l.rel = 'noopener';
+    l.textContent = text;
+    capEl.appendChild(l);
+  }
+
   function renderCaption(a) {
     capEl.textContent = '';
     var title = a.getAttribute('data-title');
     var chain = a.getAttribute('data-chain');
+    var shop = a.getAttribute('data-shop');
     if (title) {
       var t = doc.createElement('span');
       t.className = 'lightbox-title';
       t.textContent = title;
       capEl.appendChild(t);
     }
-    if (chain) {
-      var l = doc.createElement('a');
-      l.className = 'lightbox-chain';
-      l.href = chain;
-      l.target = '_blank';
-      l.rel = 'noopener';
-      l.textContent = 'View on Ethereum';
-      capEl.appendChild(l);
-    }
+    if (shop) captionLink('lightbox-shop', shop, 'Collect it in the shop');
+    if (chain) captionLink('lightbox-chain', chain, 'View on Ethereum');
     capEl.hidden = !capEl.firstChild;
   }
 

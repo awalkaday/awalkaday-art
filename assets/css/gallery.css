@@ -118,7 +118,9 @@ dialog.lightbox.is-loading .lightbox-img { opacity: 0.25; }
 }
 .lightbox-caption[hidden] { display: block; visibility: hidden; }
 .lightbox-title { margin-right: 1em; }
-.lightbox-chain { white-space: nowrap; }
+.lightbox-chain,
+.lightbox-shop { white-space: nowrap; }
+.lightbox-shop { margin-right: 1em; }
 
 .lightbox-btn {
   position: absolute;
