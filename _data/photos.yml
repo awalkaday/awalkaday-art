@@ -31,3 +31,15 @@
   alt: "Black-and-white photograph of a narrow corner building where two cobbled streets meet, under a cloudy sky"
   chain: "https://etherscan.io/nft/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1/195"
   shop: "https://collect.awalkaday.art/71-2022/"
+
+# The two photographs that were minted but missing from the gallery until December 2026.
+
+"e8248035":
+  title: "awalkaday 99-2022"
+  alt: "Black-and-white photograph of a street seen from below, a church tower on the right and office towers in the distance"
+  chain: "https://etherscan.io/nft/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1/219"
+
+"0b75a17b":
+  title: "awalkaday 97-2022"
+  alt: "Black-and-white photograph of bare branches in front of glass office towers, the sun reflected in one of them"
+  chain: "https://etherscan.io/nft/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1/220"
